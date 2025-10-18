@@ -1,0 +1,11 @@
+numpy
+polars 
+pandas
+matplotlib
+pyarrow
+seaborn
+fastparquet
+plotly
+
+jupyter
+ipykernel

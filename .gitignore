@@ -1,0 +1,6 @@
+# Bỏ qua thư mục input
+input/
+
+# Bỏ qua cache
+__pycache__/
+*.pyc
