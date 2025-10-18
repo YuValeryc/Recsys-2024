@@ -4,3 +4,5 @@ input/
 # Bỏ qua cache
 __pycache__/
 *.pyc
+
+output.csv

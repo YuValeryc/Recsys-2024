@@ -9,3 +9,6 @@ plotly
 
 jupyter
 ipykernel
+
+scikit-learn
+nltk
